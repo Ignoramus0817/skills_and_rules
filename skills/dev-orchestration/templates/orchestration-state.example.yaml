@@ -1,0 +1,34 @@
+# Copy this file to <workspace>/dev-orchestration.yaml and fill values as they become known.
+version: 1
+
+discord:
+  guild_id: null
+  control_channel_id: null
+  alerts_channel_id: null
+  ops_forum_id: null
+  misc_forum_id: null
+  nsfw_forum_id: null
+
+code_roots:
+  - /home/agentdev/code
+
+defaults:
+  coding_harness: cursor
+  control_soft_max_turns: 3
+  control_soft_max_minutes: 5
+  alert_on_background_completion: true
+  alert_on_background_failure: true
+  disk_warn_percent: 85
+  auto_push: false
+  auto_deploy: false
+
+projects:
+  # popia:
+  #   repo: /home/agentdev/code/popia
+  #   forum_id: "123456789012345678"
+  #   age_restricted: false
+  #   default_harness: cursor
+  #   durable_context:
+  #     - AGENTS.md
+  #     - README.md
+  #     - docs/architecture.md
